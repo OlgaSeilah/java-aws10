@@ -134,13 +134,8 @@ public class MyArray<E> implements IMyArray<E> {
     public boolean removeAll(MyArray<E> otherArray) {
         if (otherArray == null || otherArray.size() == 0) return false;
 
-        System.out.println("First array: " + Arrays.toString(toArray()));
-        System.out.println("Array to remove: " + Arrays.toString(otherArray.toArray()));
-
         for (int i = 0; i < otherArray.size(); i++) {
-            if (remove(otherArray.get(i))) {
-                System.out.println("Result array: " + Arrays.toString(toArray()));
-            }
+            remove(otherArray.get(i));
         }
 
         return true; // удалить все элементы из другого массива из первого массива. рассмотреть разные варианты, лучше 2 метода (что, если не все элементы из 2го есть в первом?)
